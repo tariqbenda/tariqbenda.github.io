@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0b0b0c;
+  --surface: #141416;
+  --card: #151517;
+  --text: #f4f3f1;
+  --muted: #98958d;
+  --line: rgba(255, 255, 255, 0.1);
+  --accent: #ff5a1f;
+  --accent-ink: #0b0b0c;
+  --glow: rgba(255, 90, 31, 0.16);
+  --navbg: rgba(11, 11, 12, 0.72);
+}
+
+[data-theme='light'] {
+  --bg: #f5f3ef;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --text: #161513;
+  --muted: #6e6a62;
+  --line: rgba(0, 0, 0, 0.12);
+  --accent: #f14e0a;
+  --accent-ink: #fff7f2;
+  --glow: rgba(241, 78, 10, 0.12);
+  --navbg: rgba(245, 243, 239, 0.78);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
