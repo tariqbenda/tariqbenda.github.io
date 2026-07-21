@@ -16,7 +16,7 @@ export const projects: Project[] = [
   {
     id: 'syncscript-app',
     title: 'SyncScript App',
-    meta: 'Product · iOS + Web',
+    meta: 'Web App · Design + Build',
     year: '2026',
     video: '/Showcase_video.mp4',
     gradient: 'from-[#FF5A1F] via-[#FF8A3D] to-[#3a1c0c]',
