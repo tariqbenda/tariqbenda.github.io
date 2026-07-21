@@ -5,6 +5,8 @@ export type Project = {
   year: string
   /** Optional real screenshot in /public. Falls back to a gradient tile. */
   image?: string
+  /** Optional showcase video in /public. Takes precedence over image and gradient. */
+  video?: string
   /** Tailwind gradient classes used for the placeholder tile. */
   gradient: string
   href: string
@@ -16,8 +18,9 @@ export const projects: Project[] = [
     title: 'SyncScript App',
     meta: 'Product · iOS + Web',
     year: '2026',
+    video: '/Showcase_video.mp4',
     gradient: 'from-[#FF5A1F] via-[#FF8A3D] to-[#3a1c0c]',
-    href: '#contact',
+    href: 'https://syncscript.dev',
   },
   {
     id: 'syncscript-dash',
@@ -126,9 +129,9 @@ export const marqueeItems: string[] = [
 export type SocialLink = { label: string; href: string }
 
 export const socials: SocialLink[] = [
-  { label: 'GITHUB', href: 'https://github.com' },
+  { label: 'GITHUB', href: 'https://github.com/tariqbenda' },
   { label: 'DRIBBBLE', href: 'https://dribbble.com' },
-  { label: 'LINKEDIN', href: 'https://linkedin.com' },
+  { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/tariq-ben-dallah-416381199/' },
   { label: 'X', href: 'https://x.com' },
 ]
 

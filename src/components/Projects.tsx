@@ -9,14 +9,26 @@ export default function Projects() {
       </div>
 
       <div className="grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-[22px]">
-        {projects.map((project) => (
+        {projects.map((project) => {
+          const external = project.href.startsWith('http')
+          return (
           <a
             key={project.id}
             href={project.href}
+            {...(external ? { target: '_blank', rel: 'noreferrer' } : {})}
             className="group block overflow-hidden rounded-[18px] border border-line bg-card transition-all duration-300 hover:-translate-y-[6px] hover:border-accent hover:shadow-[0_18px_44px_var(--glow)]"
           >
             <div className="h-[250px] overflow-hidden">
-              {project.image ? (
+              {project.video ? (
+                <video
+                  src={project.video}
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                />
+              ) : project.image ? (
                 <img
                   src={project.image}
                   alt={project.title}
@@ -40,7 +52,8 @@ export default function Projects() {
               <span className="font-mono text-xs text-muted">{project.year}</span>
             </div>
           </a>
-        ))}
+          )
+        })}
       </div>
     </section>
   )
