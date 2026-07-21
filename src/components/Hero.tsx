@@ -1,4 +1,4 @@
-import profilePhoto from '../assets/tariq.jpeg'
+import profilePhoto from '../assets/Tariq.jpeg'
 
 const floatingTags = [
   {

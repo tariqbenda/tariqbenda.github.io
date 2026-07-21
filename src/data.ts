@@ -130,10 +130,10 @@ export type SocialLink = { label: string; href: string }
 
 export const socials: SocialLink[] = [
   { label: 'GITHUB', href: 'https://github.com/tariqbenda' },
-  { label: 'DRIBBBLE', href: 'https://dribbble.com' },
+//   { label: 'DRIBBBLE', href: 'https://dribbble.com' },
   { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/tariq-ben-dallah-416381199/' },
-  { label: 'X', href: 'https://x.com' },
+//   { label: 'X', href: 'https://x.com' },
 ]
 
-export const contactEmail = 'hey@tariq.design'
+export const contactEmail = 't.bendallah@gmail.com'
 export const openToWork = true
