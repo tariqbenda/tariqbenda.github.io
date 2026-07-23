@@ -94,7 +94,7 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     period: '2025 — 26',
-    role: 'Full-Stack Developer Intern · Highness Digital',
+    role: 'Full-Stack Developer Intern · Highness Digital Sarl',
     detail:
       'Built SyncForm, a collaborative form builder — the real-time editing layer on Y.js and WebSockets, the builder end to end with undo/redo and version history, and a six-state review workflow with commenting.',
   },
@@ -168,9 +168,7 @@ export type SocialLink = { label: string; href: string }
 
 export const socials: SocialLink[] = [
   { label: 'GITHUB', href: 'https://github.com/tariqbenda' },
-//   { label: 'DRIBBBLE', href: 'https://dribbble.com' },
-  { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/tariq-ben-dallah-416381199/' },
-//   { label: 'X', href: 'https://x.com' },
+  { label: 'LINKEDIN', href: 'https://www.linkedin.com/in/tariqbendallah' },
 ]
 
 export const contactEmail = 't.bendallah@gmail.com'
