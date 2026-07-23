@@ -55,8 +55,8 @@ export default function Contact() {
       </div>
 
       <div className="mt-[90px] flex flex-wrap justify-between gap-3 border-t border-line pt-[22px] font-mono text-xs text-muted">
-        <span>© 2026 Tariq</span>
-        <span>Remote / Worldwide</span>
+        <span>© 2026 Tariq Bendallah</span>
+        <span>Agadir, Morocco · Remote</span>
       </div>
     </section>
   )

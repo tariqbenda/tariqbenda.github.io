@@ -3,6 +3,8 @@ export type Project = {
   title: string
   meta: string
   year: string
+  /** Short recruiter-facing blurb revealed on hover/focus over the card. */
+  description?: string
   /** Optional real screenshot in /public. Falls back to a gradient tile. */
   image?: string
   /** Optional showcase video in /public. Takes precedence over image and gradient. */
@@ -15,37 +17,71 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: 'syncscript-app',
-    title: 'SyncScript App',
-    meta: 'Web App · Design + Build',
+    title: 'SyncScript',
+    meta: 'Collaborative SaaS · Solo Build',
     year: '2026',
+    description:
+      'A shared code editor for live technical interviews. Conflict-free real-time editing on Y.js CRDTs, sandboxed execution across six languages, and rooms candidates join from one link — no signup, no install. Shipped end to end, solo.',
     video: '/Showcase_video.mp4',
     gradient: 'from-[#FF5A1F] via-[#FF8A3D] to-[#3a1c0c]',
     href: 'https://syncscript.dev',
   },
   {
-    id: 'syncscript-dash',
-    title: 'SyncScript Dashboard',
-    meta: 'Web App · Design + Build',
-    year: '2025',
-    gradient: 'from-[#2b2b30] via-[#3d3d44] to-[#151517]',
+    id: 'lokasync',
+    title: 'LokaSync (RentOS)',
+    meta: 'WhatsApp Ops Platform · Design + Build',
+    year: '2026',
+    description:
+      'Moroccan rental agencies run on WhatsApp and Excel. LokaSync leaves them there — a bot handles booking, clients sign the contract on mobile with OTP verification, and staff run fleet, bookings and a Gantt availability calendar from the dashboard. In development.',
+    image: '/rentos.webp',
+    gradient: 'from-[#C1502E] via-[#E7DDCB] to-[#14284E]',
     href: '#contact',
   },
   {
-    id: 'pulse',
-    title: 'Pulse Fitness',
-    meta: 'Mobile · UI Design',
-    year: '2025',
-    gradient: 'from-[#1f6feb] via-[#3DD68C] to-[#0d2a1e]',
+    id: 'sentinel-health',
+    title: 'Sentinel Health',
+    // TODO: confirm role — video shows brand + product UI; adjust if you also built it.
+    meta: 'Health App · Brand + UI Design',
+    year: '2026',
+    description:
+      'Your health data is worth a fortune — Sentinel hands you the key. A readiness dashboard (HRV, sleep, VO₂ max) and doctor sharing that is scoped, expiring and revocable. Private beta, early 2026.',
+    video: '/sentinel-promo.mp4',
+    gradient: 'from-[#2F4038] via-[#8A9A85] to-[#1B241F]',
     href: '#contact',
   },
-  {
-    id: 'nomad',
-    title: 'Nomad Brand Site',
-    meta: 'Web · Brand + Front-end',
-    year: '2024',
-    gradient: 'from-[#FFB03A] via-[#FF5A1F] to-[#2a1608]',
-    href: '#contact',
-  },
+//   {
+//     id: 'syncscript-dash',
+//     title: 'SyncScript Dashboard',
+//     meta: 'Web App · Design + Build',
+//     year: '2025',
+//     // TODO: replace with real copy — placeholder grounded only in the card's role.
+//     description:
+//       "SyncScript's control surface — designed and built to stay fast and legible as the product scales.",
+//     gradient: 'from-[#2b2b30] via-[#3d3d44] to-[#151517]',
+//     href: '#contact',
+//   },
+//   {
+//     id: 'pulse',
+//     title: 'Pulse Fitness',
+//     meta: 'Mobile · UI Design',
+//     year: '2025',
+//     // TODO: replace with real copy — placeholder grounded only in the card's role.
+//     description:
+//       'Mobile fitness app — UI design for workout tracking and progress, built around a clean, motivating interface.',
+//     gradient: 'from-[#1f6feb] via-[#3DD68C] to-[#0d2a1e]',
+//     href: '#contact',
+//   },
+//   {
+//     id: 'nomad',
+//     title: 'Nomad Brand Site',
+//     meta: 'Web · Brand + Front-end',
+//     year: '2024',
+//     // TODO: replace with real copy — placeholder grounded only in the card's role.
+//     description:
+//       'Brand identity and marketing site — from wordmark and visual language to the shipped front-end.',
+//     gradient: 'from-[#FFB03A] via-[#FF5A1F] to-[#2a1608]',
+//     href: '#contact',
+//   },
 ]
 
 export type Experience = {
@@ -57,21 +93,17 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    period: '2024 — Now',
-    role: 'Design Engineer · SyncScript',
+    period: '2025 — 26',
+    role: 'Full-Stack Developer Intern · Highness Digital',
     detail:
-      'Designing and building the SyncScript product end-to-end — brand, UI system and front-end.',
+      'Built SyncForm, a collaborative form builder — the real-time editing layer on Y.js and WebSockets, the builder end to end with undo/redo and version history, and a six-state review workflow with commenting.',
+  },
+  {
+    period: '2022 — Now',
+    role: '1337 Coding School · 42 Network',
+    detail:
+      'Peer-to-peer, project-based curriculum — no lectures, evaluated by peer review on working software. Full-stack real-time platforms and Docker infrastructure built from scratch.',
     current: true,
-  },
-  {
-    period: '2022 — 24',
-    role: 'Product Designer · Freelance',
-    detail: 'Web apps and brand sites for early-stage startups, from wireframe to launch.',
-  },
-  {
-    period: '2021 — 22',
-    role: 'UI Designer · Studio Nord',
-    detail: 'Interfaces and design systems for agency client work.',
   },
 ]
 
@@ -84,46 +116,52 @@ export type Expertise = {
 export const expertise: Expertise[] = [
   {
     index: '01',
-    title: 'Product Design',
-    detail: 'Flows, wireframes and hi-fi UI that ship — not just look good in Figma.',
+    title: 'Real-time & CRDTs',
+    detail:
+      'Conflict-free collaborative editing on Y.js and WebSockets — multiple cursors and presence, with no refresh-to-resync failure mode.',
   },
   {
     index: '02',
-    title: 'Design Systems',
-    detail: 'Tokens, components and docs that keep teams fast and consistent.',
+    title: 'Front-end Engineering',
+    detail: 'React and Next.js App Router in TypeScript, with design systems that stay consistent as they grow.',
   },
   {
     index: '03',
-    title: 'Front-end Build',
-    detail: 'React + TypeScript builds with the polish of the original design file.',
+    title: 'Backend & Multi-tenancy',
+    detail: 'Node.js and Django APIs, PostgreSQL and Prisma, BetterAuth organizations with role-based access.',
   },
   {
     index: '04',
-    title: 'Motion & Interaction',
-    detail: 'Micro-interactions and transitions that make products feel alive.',
+    title: 'Infrastructure',
+    detail: 'Docker, NGINX with TLS, and sandboxed multi-language code execution — shipped on custom domains.',
   },
 ]
 
 export const stack: string[] = [
-  'Figma',
-  'Framer',
-  'React',
   'TypeScript',
+  'React',
   'Next.js',
   'Tailwind',
-  'Supabase',
-  'After Effects',
-  'Blender',
-  'Cursor',
+  'Y.js',
+  'WebSockets',
+  'Node.js',
+  'Django',
+  'PostgreSQL',
+  'Prisma',
+  'Redis',
+  'Docker',
+  'NGINX',
+  'BetterAuth',
+  'Figma',
 ]
 
 export const marqueeItems: string[] = [
-  'Product Design',
-  'User Interface',
+  'Real-time Collaboration',
+  'CRDTs',
+  'Full-Stack',
+  'React & Next.js',
+  'TypeScript',
   'Design Systems',
-  'Web Apps',
-  'Motion',
-  'Front-end',
 ]
 
 export type SocialLink = { label: string; href: string }

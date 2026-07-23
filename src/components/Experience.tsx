@@ -7,11 +7,11 @@ export default function Experience() {
         <div>
           <span className="font-mono text-[13px] tracking-[2px] text-accent">02 / EXPERIENCE</span>
           <h2 className="mb-3.5 mt-4 text-[clamp(30px,3.6vw,42px)] font-bold tracking-[-1.2px]">
-            Where I've worked
+            Work &amp; training
           </h2>
           <p className="m-0 max-w-[360px] text-[15px] leading-[1.7] text-muted text-pretty">
-            From client work to shipping my own product — always across the full stretch between
-            design and code.
+            Production collaborative SaaS, on top of a peer-driven engineering school — both spent
+            shipping working software.
           </p>
         </div>
 

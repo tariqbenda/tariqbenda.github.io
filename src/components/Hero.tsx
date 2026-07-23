@@ -2,7 +2,7 @@ import profilePhoto from '../assets/Tariq.jpeg'
 
 const floatingTags = [
   {
-    label: 'design',
+    label: 'real-time',
     className:
       'top-[-6px] left-[-92px] rotate-[-8deg] border-line text-muted [animation-duration:5s]',
   },
@@ -12,7 +12,7 @@ const floatingTags = [
       'top-[44px] right-[-84px] rotate-[7deg] border-accent text-accent [animation-duration:7s] [animation-delay:.6s]',
   },
   {
-    label: 'motion',
+    label: 'full-stack',
     className:
       'bottom-[-14px] left-[-70px] rotate-[5deg] border-line text-muted [animation-duration:6s] [animation-delay:1.2s]',
   },
@@ -61,13 +61,13 @@ export default function Hero() {
           Hi, I'm Tariq<span className="text-accent">.</span>
           <br />
           <span className="bg-gradient-to-r from-accent to-[#FFB03A] bg-clip-text text-transparent">
-            Design × Code.
+            Full-Stack. Real-time.
           </span>
         </h1>
 
         <p className="m-0 max-w-[560px] text-[17px] leading-[1.65] text-muted text-pretty">
-          Product designer and developer building SyncScript — clean, fast interfaces from first
-          sketch to shipped front-end. Based anywhere with Wi-Fi.
+          Full-stack engineer building real-time collaborative products — most recently SyncScript,
+          live technical interviews on a single link. Based in Agadir, Morocco.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-3.5">
